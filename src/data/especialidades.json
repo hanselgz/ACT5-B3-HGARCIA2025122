@@ -1,0 +1,17 @@
+[
+  {
+    "id": "esp-001",
+    "nombre": "Medicina General",
+    "descripcion": "Consulta médica general y chequeos"
+  },
+  {
+    "id": "esp-002",
+    "nombre": "Pediatría",
+    "descripcion": "Atención médica infantil"
+  },
+  {
+    "id": "esp-003",
+    "nombre": "Cardiología",
+    "descripcion": "Enfermedades del corazón"
+  }
+]

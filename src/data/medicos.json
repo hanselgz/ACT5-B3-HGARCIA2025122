@@ -1,0 +1,29 @@
+[
+  {
+    "id": "med-001",
+    "nombre": "Ana",
+    "apellido": "López",
+    "especialidadId": "esp-001",
+    "telefono": "5551-2345",
+    "email": "ana.lopez@clinica.com",
+    "activo": true
+  },
+  {
+    "id": "med-002",
+    "nombre": "Carlos",
+    "apellido": "Ramírez",
+    "especialidadId": "esp-003",
+    "telefono": "5559-8765",
+    "email": "carlos.ramirez@clinica.com",
+    "activo": true
+  },
+  {
+    "id": "med-003",
+    "nombre": "Lucía",
+    "apellido": "Pérez",
+    "especialidadId": "esp-002",
+    "telefono": "5552-4433",
+    "email": "lucia.perez@clinica.com",
+    "activo": true
+  }
+]

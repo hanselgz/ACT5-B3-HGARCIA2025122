@@ -1,0 +1,50 @@
+[
+  {
+    "id": "hor-001",
+    "medicoId": "med-001",
+    "diaSemana": "lunes",
+    "horaInicio": "08:00",
+    "horaFin": "12:00",
+    "duracionCitaMinutos": 30
+  },
+  {
+    "id": "hor-002",
+    "medicoId": "med-001",
+    "diaSemana": "miercoles",
+    "horaInicio": "08:00",
+    "horaFin": "12:00",
+    "duracionCitaMinutos": 30
+  },
+  {
+    "id": "hor-003",
+    "medicoId": "med-001",
+    "diaSemana": "viernes",
+    "horaInicio": "08:00",
+    "horaFin": "12:00",
+    "duracionCitaMinutos": 30
+  },
+  {
+    "id": "hor-004",
+    "medicoId": "med-002",
+    "diaSemana": "martes",
+    "horaInicio": "14:00",
+    "horaFin": "17:00",
+    "duracionCitaMinutos": 30
+  },
+  {
+    "id": "hor-005",
+    "medicoId": "med-002",
+    "diaSemana": "jueves",
+    "horaInicio": "14:00",
+    "horaFin": "17:00",
+    "duracionCitaMinutos": 30
+  },
+  {
+    "id": "hor-006",
+    "medicoId": "med-003",
+    "diaSemana": "lunes",
+    "horaInicio": "09:00",
+    "horaFin": "13:00",
+    "duracionCitaMinutos": 20
+  }
+]

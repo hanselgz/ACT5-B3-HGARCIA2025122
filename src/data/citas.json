@@ -1,0 +1,14 @@
+[
+  {
+    "id": "dffca1f1-f30e-4ed1-9bfd-bfeeb129f793",
+    "pacienteId": "pac-001",
+    "medicoId": "med-001",
+    "especialidadId": "esp-001",
+    "fecha": "2026-08-03",
+    "horaInicio": "08:00",
+    "horaFin": "08:30",
+    "estado": "pendiente",
+    "creadaEn": "2026-07-31T03:03:57.962Z",
+    "motivo": "Chequeo general"
+  }
+]

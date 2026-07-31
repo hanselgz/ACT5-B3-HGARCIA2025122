@@ -1,0 +1,20 @@
+[
+  {
+    "id": "pac-001",
+    "nombre": "María",
+    "apellido": "Gómez",
+    "documento": "1234567890101",
+    "telefono": "5551-1111",
+    "email": "maria.gomez@example.com",
+    "fechaNacimiento": "1990-05-12"
+  },
+  {
+    "id": "pac-002",
+    "nombre": "José",
+    "apellido": "Martínez",
+    "documento": "2345678901202",
+    "telefono": "5552-2222",
+    "email": "jose.martinez@example.com",
+    "fechaNacimiento": "1985-11-03"
+  }
+]
